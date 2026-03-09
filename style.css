@@ -1,0 +1,63 @@
+table {
+    width: 100%;
+    height: 100vh;
+}
+
+tr,
+td {
+    width: 5%;
+    height: 8vh;
+}
+
+p {
+    text-align: center;
+}
+
+th,
+td {
+    border: solid 1px black
+}
+
+.bordernone {
+    border: none
+}
+
+.MetaisAT {
+    background-color: #efe55b;
+}
+
+.NãoMetais {
+    background-color: #b3d76a;
+}
+
+.MetaisAlcalinos {
+    background-color: #f5c95e;
+}
+
+.MetaisDeTransição {
+    background-color: #f2b0b0;
+}
+
+.OutrosMetais {
+    background-color: #a3c5d3;
+}
+
+.SemiMetais {
+    background-color: #66c4bc;
+}
+
+.Halogênios {
+    background-color: #a7dff3;
+}
+
+.GasesNobres {
+    background-color: #67afde;
+}
+
+.Lantanídeos {
+    background-color: #97d7e1;
+}
+
+.Actinídios {
+    background-color: #e2bdd8;
+}
